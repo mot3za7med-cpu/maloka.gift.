@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#9b4bbd">
+  <title>رسالة لمَلوكة 💗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="sparkles" aria-hidden="true"></div>
+
+  <main>
+    <section class="gate" id="gate">
+      <div class="gate-card glass">
+        <div class="tiny-flower">✿</div>
+        <p class="eyebrow">A LITTLE SURPRISE FOR</p>
+        <h1 class="logo">MALOKA<span>♡</span></h1>
+        <p class="gate-copy">في حاجة صغيرة مستنياكي هنا...</p>
+        <div class="lock">🔐</div>
+        <label for="password">اكتبي تاريخك المميز عشان تفتحي المفاجأة</label>
+        <input id="password" type="password" inputmode="numeric" placeholder="اليوم/الشهر/السنة" autocomplete="off">
+        <button class="primary-btn" id="unlockBtn">افتحي المفاجأة <span>♡</span></button>
+        <p class="error" id="error" role="alert"></p>
+        <p class="hint">made with a little bit of care ✨</p>
+      </div>
+    </section>
+
+    <section class="site hidden" id="site">
+      <header class="topbar">
+        <a class="mini-logo" href="#">MALOKA<span>♡</span></a>
+        <span class="top-note">a page made just for you</span>
+      </header>
+
+      <section class="hero">
+        <div class="hero-text">
+          <span class="pill">✦ A SPECIAL LITTLE PLACE ✦</span>
+          <h2>أهلاً يا <em>ملوكة</em> 💗</h2>
+          <p>عملنالك صفحة صغيرة فيها صورك، وكلام حلو، وشوية تفاصيل معمولين مخصوص عشان يرسموا ابتسامة على وشك.</p>
+          <button class="secondary-btn" id="goGallery">يلا نشوف الصور <span>↓</span></button>
+        </div>
+        <div class="hero-photo-wrap">
+          <div class="photo-halo"></div>
+          <img class="hero-photo" src="maloka1.jpeg" alt="صورة ملوكة">
+          <span class="floating-heart heart-a">♡</span><span class="floating-heart heart-b">✦</span>
+          <div class="photo-caption">little moments, big smiles</div>
+        </div>
+      </section>
+
+      <section class="message-section">
+        <div class="section-heading"><span>01 / A NOTE</span><h2>كام كلمة من القلب</h2></div>
+        <article class="note-card glass">
+          <div class="note-icon">💌</div>
+          <p>يا ملوكة، الصفحة دي معمولة عشان تبقى حاجة لطيفة تفتحيها وتتبسطي بيها. حبيت أجمعلك شوية صور وذكريات في مكان واحد، وأفكرك إن وجودك وضحكتك بيخلّوا التفاصيل العادية أحلى.</p>
+          <p>أتمنى أيامك تبقى مليانة راحة وفرحة ونجاحات، وتفضلي دايمًا محاطة بناس بتحبلك الخير. وخلي الابتسامة دي موجودة على طول يا ملوكة. 💜</p>
+          <div class="signature">— من حد حب يعملك مفاجأة ♡</div>
+        </article>
+      </section>
+
+      <section class="gallery-section" id="gallery">
+        <div class="section-heading"><span>02 / YOUR MOMENTS</span><h2>ألبوم ملوكة</h2><p>كل صورة ليها حكاية صغيرة ✨</p></div>
+        <div class="gallery">
+          <button class="gallery-item tall" data-full="maloka1.jpeg"><img src="maloka1.jpeg" alt="ملوكة 1"><span>♡</span></button>
+          <button class="gallery-item" data-full="maloka2.jpeg"><img src="maloka2.jpeg" alt="ملوكة 2"><span>♡</span></button>
+          <button class="gallery-item" data-full="maloka3.webp"><img src="maloka3.webp" alt="ملوكة 3"><span>♡</span></button>
+          <button class="gallery-item" data-full="maloka4.webp"><img src="maloka4.webp" alt="ملوكة 4"><span>♡</span></button>
+          <button class="gallery-item tall" data-full="maloka5.jpeg"><img src="maloka5.jpeg" alt="ملوكة 5"><span>♡</span></button>
+          <button class="gallery-item" data-full="maloka6.webp"><img src="maloka6.webp" alt="ملوكة 6"><span>♡</span></button>
+          <button class="gallery-item" data-full="maloka7.webp"><img src="maloka7.webp" alt="ملوكة 7"><span>♡</span></button>
+        </div>
+        <p class="gallery-tip">اضغطي على أي صورة عشان تشوفيها بحجم أكبر 💗</p>
+      </section>
+
+      <section class="surprise-section">
+        <div class="surprise-card glass">
+          <div class="gift">🎁</div>
+          <h2>لسه فيه مفاجأة صغيرة</h2>
+          <p>اضغطي على الزر وشوفي الرسالة الأخيرة.</p>
+          <button class="primary-btn" id="surpriseBtn">افتحي رسالتك 💜</button>
+          <div class="final-message hidden" id="finalMessage">
+            <div class="big-heart">♡</div>
+            <h3>خليكي دايمًا مبسوطة يا ملوكة</h3>
+            <p>ربنا يكتبلك كل حاجة حلوة، ويحققلك اللي بتتمنيه، ويخلي أيامك أخف وأجمل من اللي قبلها. دي مجرد صفحة صغيرة، بس معمولة بكل اهتمام عشانك. 🌷</p>
+          </div>
+        </div>
+      </section>
+      <footer>صُنعت بابتسامة مخصوص لـ <strong>MALOKA</strong> ♡</footer>
+    </section>
+  </main>
+
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="عرض الصورة">
+    <button class="close-lightbox" id="closeLightbox" aria-label="إغلاق">×</button>
+    <img id="lightboxImage" src="" alt="صورة ملوكة">
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
